@@ -7,8 +7,8 @@ Each subsystem maintains its own setup instructions, configuration specs, and us
 
 | Repository | Description | Documentation |
 | :--- | :--- | :--- |
-| **`ai_navigation`** | Autonomous path planning, localization, and navigation stack. | [ai_navigation README](https://github.com/JACart2/ai_navigation/blob/main/README.md) |
-| **`anomaly_detection`** | ROS2 LLM-based anomaly detection, bag recording UI, and offline evaluation pipeline. | [anomaly_detection README](https://github.com/JACart2/anomamly_detection/blob/main/README.md) |
+| **`ai_navigation`** | Autonomous path planning, localization, and navigation stack. | [ai-navigation README](https://github.com/JACart2/ai-navigation/blob/main/README.md) |
+| **`anomaly_detection`** | ROS2 LLM-based anomaly detection, bag recording UI, and offline evaluation pipeline. | [anomaly_detection README](https://github.com/JACart2/anomaly_detection/blob/main/README.md) |
 | **`ui`** | On-cart user interface and operator controls. | [ui README](https://github.com/JACart2/ui/blob/main/README.md) |
 | **`dashboard`** | System telemetry, fleet monitoring, and web dashboard services. | [dashboard README](https://github.com/JACart2/dashboard/blob/main/README.md) |
 | **`docker_files`** | Dockerfiles, container configurations, and development launch scripts (e.g., `dev-run-anomaly-detection.sh`). | [docker_files README](https://github.com/JACart2/docker_files/blob/main/README.md) |
